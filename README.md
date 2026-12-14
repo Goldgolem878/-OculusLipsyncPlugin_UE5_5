@@ -6,10 +6,6 @@ This hasn't been tested in a packaged game yet
 
 LipSyncSequence generation and playback is working
 
-# How to Extract
-
-Use 7Zip :3
-
 # How to Install
 
 add the "OVRLipSync" file to your project folder ...\Project\Plugins\
